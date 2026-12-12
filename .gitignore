@@ -1,0 +1,11 @@
+# Datos confidenciales del ingenio: nunca se versionan
+data/
+*.xlsx
+*.xls
+*.pkl
+*.db
+
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*:Zone.Identifier

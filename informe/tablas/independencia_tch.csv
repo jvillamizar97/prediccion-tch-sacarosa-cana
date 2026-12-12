@@ -1,0 +1,5 @@
+,Grupos,Registros,Registros por grupo,ICC,p (F),Lectura
+Mes-año (mismo mes de un mismo año),48.0,11388.0,237.25,0.059354293390922325,8.054957293671284e-123,Errores parecidos dentro del grupo
+"Hacienda (misma finca, cualquier fecha)",619.0,11206.0,18.103392568659128,0.08901053384265938,5.473541195248105e-92,Errores parecidos dentro del grupo
+Hacienda × mes-año (misma finca y mes),2497.0,8800.0,3.5242290748898677,0.309715547129974,1.1743986330570508e-196,Errores parecidos dentro del grupo
+"Lote (mismo lote, distintos cortes)",2987.0,9746.0,3.2628054904586543,0.1295539202418601,3.816210384024683e-39,Errores parecidos dentro del grupo

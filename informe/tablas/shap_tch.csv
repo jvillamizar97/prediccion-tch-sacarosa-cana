@@ -1,0 +1,35 @@
+,shap_abs_medio
+Cod.Estado #,5.370843
+Edad Ult Cos,5.236538
+Variedad,4.527227
+tch_media_hacienda,3.4586642
+tch_media_lote,3.3218668
+tch_zona_3m,2.476509
+Dist Km,2.1085615
+tch_zona_1m,1.9289125
+tch_corte_anterior,1.7704417
+Tenencia,1.4317697
+aplico_madurante,1.2005061
+Lluvias 0 -3,1.0622555
+tch_hacienda_3m,1.0203238
+sac_zona_1m,0.9852946
+Suelo,0.8199427
+Cerca de,0.7880448
+M3_Riego_ha,0.6417219
+Tipo Quema,0.6131989
+Area Neta,0.59964854
+Luvias 9 -FC,0.52727544
+sac_media_hacienda,0.48110598
+T.Corte,0.4225358
+Lluvias tres a seis,0.39988056
+Lluvias seis a nueve,0.34736812
+Lluvias (2 Meses Ant.),0.34192058
+DDUlt.Riego,0.32683516
+Zona,0.32220107
+M3 Riego,0.2979093
+sac_hacienda_3m,0.294089
+sac_media_lote,0.24213591
+sin_historial_lote,0.22177011
+sac_corte_anterior,0.15556553
+lluvia_sin_registro,0.12083009
+aplico_fertilizante,0.08946062

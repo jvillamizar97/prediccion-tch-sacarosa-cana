@@ -1,0 +1,7 @@
+Modelo,Familia,Hiperparámetro,MAE_CV,RMSE_CV,R2_CV,Intentos completos,Intentos cortados
+XGBoost,Boosting,"n_estimators=1500, learning_rate=0.01021, max_depth=6, min_child_weight=20, subsample=1, colsample_bytree=0.4, reg_lambda=0.5333",17.706965613756083,23.68743559506944,0.4317777858707862,45,15
+Random Forest,Bagging,"n_estimators=600, max_depth=None, min_samples_leaf=1, max_features=0.4",18.310517605013583,24.34618804907486,0.4005416465055607,20,10
+Lasso,Lineal,alpha=0.01363,19.285859292978337,25.603996516261702,0.3322363976296161,19,6
+Ridge,Lineal,alpha=30.24,19.339934597401943,25.652168208591213,0.3299810717190398,16,9
+Lineal,Lineal,-,19.60130640185919,25.94707265498769,0.31457776590493525,0,0
+KNN,Vecinos,"n_neighbors=25, weights=distance, p=1",19.99997713858372,26.313161721324317,0.29952586065712433,20,10

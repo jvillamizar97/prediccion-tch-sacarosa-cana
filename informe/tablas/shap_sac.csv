@@ -1,0 +1,38 @@
+,shap_abs_medio
+sac_zona_1m,0.19823124
+semanas_madurante,0.18704134
+mes_sin,0.15497606
+Variedad,0.13329022
+Lluvias (2 Meses Ant.),0.10124377
+T.Corte,0.09786891
+sac_media_hacienda,0.09135983
+mes_cos,0.08135736
+Edad Ult Cos,0.077817
+anios_desde_siembra,0.05824855
+producto_madurante,0.05706768
+Area Neta,0.042483564
+sac_media_lote,0.042160783
+dosis_madurante,0.04045811
+tch_media_lote,0.029162727
+aplico_madurante,0.026792223
+Cerca de,0.024699794
+sac_corte_anterior,0.023605913
+tch_hacienda_3m,0.021952381
+Dist Km,0.021692775
+Tipo Quema,0.021126851
+DDUlt.Riego,0.020605443
+Suelo,0.019238621
+Tenencia,0.018038742
+sin_historial_lote,0.017988471
+Lluvias 0 -3,0.01771328
+tch_media_hacienda,0.013572108
+Cod.Estado #,0.01249394
+M3_Riego_ha,0.012443837
+cosecha_epoca_seca,0.011440388
+Lluvias seis a nueve,0.010714564
+Zona,0.0095759425
+Lluvias tres a seis,0.009480066
+lluvia_sin_registro,0.0040222057
+M3 Riego,0.0039671073
+aplico_fertilizante,0.003247771
+Num.Riegos,0.0019508454

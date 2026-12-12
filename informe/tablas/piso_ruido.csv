@@ -1,0 +1,3 @@
+,RMSE ingenuo (promedio),RMSE del modelo (CV),Piso B: Gamma (con estas variables),Piso A: gemelos (ruido propio del lote),Pares de gemelos,% del camino recorrido hacia el piso B,Margen sobre el piso B (%)
+TCH,32.47794529594958,23.68743559506944,17.195193267579473,16.163672758967706,4404.0,57.51915417172177,37.75614630473918
+%Sac.Caña,1.115397250857345,0.8970770623928646,0.6245626785316838,0.6181379572697986,4378.0,44.479382825468214,43.63283193639567
